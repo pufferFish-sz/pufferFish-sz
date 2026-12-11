@@ -32,4 +32,4 @@ Character SFX redesign for Ruhua, a mechanical puppet in Tencent's *The Hidden O
 
 ## Contact
 
-shangyiz@andrew.cmu.edu
+shangyiz@alumni.cmu.edu
