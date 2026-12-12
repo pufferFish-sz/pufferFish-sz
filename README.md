@@ -6,15 +6,15 @@ I build tools and pipelines that turn manual workflows into systems teams rely o
 
 **Portfolio:** [pufferfish-sz.github.io/pufferfishmusic](https://pufferfish-sz.github.io/pufferfishmusic/)
 
-## Sound demo: Ruhua character SFX redesign
+## Featured demo: Procedural contact audio
 
-Character SFX redesign for Ruhua, a mechanical puppet in Tencent's *The Hidden Ones* (Wwise, REAPER, Python + WAAPI).
+Real-time procedural sound for impacts, drops, rolling and sliding, synthesized from the game's physics instead of recorded samples. My master's thesis project at Carnegie Mellon: a C++ core, an FMOD Studio plug-in, and a Unity demo.
 
-<a href="https://pufferfish-sz.github.io/pufferfishmusic/#hidden-ones">
-  <img src="https://img.youtube.com/vi/NvPBncXmLV8/maxresdefault.jpg" alt="Ruhua character SFX redesign for The Hidden Ones: watch on my portfolio" width="600">
+<a href="https://youtu.be/Y0EIFlUERA4">
+  <img src="https://img.youtube.com/vi/Y0EIFlUERA4/maxresdefault.jpg" alt="Procedural contact audio Unity demo: watch on YouTube" width="600">
 </a>
 
-▶ [Watch on my portfolio](https://pufferfish-sz.github.io/pufferfishmusic/#hidden-ones) · [Watch on YouTube](https://youtu.be/NvPBncXmLV8)
+▶ [Watch on YouTube](https://youtu.be/Y0EIFlUERA4) · [See the project](https://github.com/pufferFish-sz/ProceduralAudio_ImpactSounds)
 
 ## Featured projects
 
